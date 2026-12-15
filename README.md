@@ -1,56 +1,41 @@
-<div align="center">
-
-# Olá, eu sou o Elucenildo Lucas 👋
+# Elucenildo Lucas
 
 **Estudante de Análise e Desenvolvimento de Sistemas (UNINASSAU) · Técnico em Design Gráfico (ETE)**  
-*TI, Hardware & Servidores · Front-end / UI · Inglês Avançado*
+TI, Hardware & Servidores · Front-end / UI · Inglês Avançado
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elucenildo-lucasc/)
-[![Portfólio Web](https://img.shields.io/badge/Portf%C3%B3lio_Web-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=0F172A)](https://lucanxx.github.io/)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/lucascosta135)
-[![Email](https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elucenildolucas@gmail.com)
-
-</div>
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_Web-FF4D00?style=flat-square&logoColor=white)](https://lucanxx.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elucenildo-lucasc/)
+[![Behance](https://img.shields.io/badge/Behance-111111?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/lucascosta135)
+[![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:elucenildolucas@gmail.com)
 
 ---
 
-### 🧑‍💻 Sobre mim
+### Sobre mim
 
-- 🎓 Cursando **Graduação em Análise e Desenvolvimento de Sistemas (EAD)** na **UNINASSAU** (previsão de conclusão: **dez/2028**).
-- 🛠️ Experiência prática em **suporte técnico**, **manutenção e diagnóstico de hardware**, **administração de servidores** e **sistemas de monitoramento/CFTV (Intelbras)** na **BBTEC** e **Daniel Queiroz Info**.
-- 🎨 Formado **Técnico em Design Gráfico (ETE, 2025)**, com atuação em projetos digitais nacionais e internacionais — unindo olhar visual de **UI/Design** à base técnica em **TI**.
-- 🌍 **Inglês Avançado** (vivência em projetos internacionais e atendimento/relatórios bilíngues) e **Espanhol Básico**.
-- 🎯 Em busca da minha primeira oportunidade de **Estágio em TI** *(Remoto ou Híbrido em Recife/PE, João Pessoa/PB e Goiana/PE)* nas áreas de **Suporte / Infraestrutura**, **Front-end / UI**, **Banco de Dados** ou **QA**.
+Estudante da graduação em **Análise e Desenvolvimento de Sistemas (EAD – UNINASSAU)**, com previsão de conclusão em **dez/2028**, e formado **Técnico em Design Gráfico (ETE, 2025)**.
 
----
+Antes de entrar na graduação em ADS, construí base prática trabalhando com suporte técnico, manutenção e diagnóstico de hardware, administração de servidores e sistemas de monitoramento/CFTV (Intelbras) na **BBTEC** e na **Daniel Queiroz Info**. Em paralelo, atuei com design digital para projetos nacionais e internacionais, desenvolvendo olhar apurado para interfaces (UI), organização de demandas e comunicação em português e inglês.
 
-### 🧰 Tecnologias, Estudos e Ferramentas
-
-**Base em desenvolvimento (ADS & Projetos Práticos):**  
-![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=1572B6)
-![Java](https://img.shields.io/badge/Java_(B%C3%A1sico)-0F172A?style=flat-square&logo=openjdk&logoColor=F89820)
-![SQL](https://img.shields.io/badge/SQL_%2F_Banco_de_Dados-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
-![Git](https://img.shields.io/badge/Git_%26_GitHub-0F172A?style=flat-square&logo=git&logoColor=F05032)
-
-**Infraestrutura, Design & Organização:**  
-![Hardware](https://img.shields.io/badge/Hardware_%26_Servidores-0F172A?style=flat-square&logo=linuxserver&logoColor=34D399)
-![Illustrator](https://img.shields.io/badge/Adobe_Illustrator-0F172A?style=flat-square&logo=adobeillustrator&logoColor=FF9A00)
-![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-0F172A?style=flat-square&logo=adobephotoshop&logoColor=31A8FF)
-![Trello](https://img.shields.io/badge/Trello-0F172A?style=flat-square&logo=trello&logoColor=0052CC)
-![Notion](https://img.shields.io/badge/Notion-0F172A?style=flat-square&logo=notion&logoColor=FFFFFF)
+Atualmente busco minha primeira oportunidade de **Estágio em TI** (remoto no Brasil ou híbrido em Recife/PE, João Pessoa/PB e Goiana/PE), com interesse em **Suporte / Infraestrutura**, **Front-end / UI**, **Banco de Dados** e **QA**.
 
 ---
 
-### 📂 Repositórios em Destaque
+### Base técnica e ferramentas
 
-| Repositório | Descrição | Stack |
+- **TI & Infraestrutura:** Suporte Técnico, Diagnóstico e Manutenção de Hardware, Administração de Servidores, Redes Locais e CFTV (Intelbras).
+- **ADS & Desenvolvimento:** HTML5, CSS3, SQL / Banco de Dados, Lógica de Programação, Java (básico), Engenharia de Requisitos, Git e GitHub.
+- **Design & Organização:** Adobe Illustrator, Adobe Photoshop, CorelDRAW, UI Design, Trello e Notion.
+- **Idiomas:** Português (nativo), Inglês (avançado) e Espanhol (básico).
+
+---
+
+### Repositórios em destaque
+
+| Repositório | Descrição | Tecnologias |
 | :--- | :--- | :--- |
-| [**lucanxx.github.io**](https://github.com/lucanxx/lucanxx.github.io) | Meu portfólio web pessoal responsivo publicado ao vivo no GitHub Pages. | `HTML5` `CSS3` `UI Design` |
-| [**estudos-ads-uninassau**](https://github.com/lucanxx/estudos-ads-uninassau) | Caderno público com anotações, scripts SQL e exercícios práticos da graduação em ADS. | `Java` `SQL` `Requisitos` |
+| [**lucanxx.github.io**](https://github.com/lucanxx/lucanxx.github.io) | Site pessoal responsivo publicado no GitHub Pages ([ver ao vivo](https://lucanxx.github.io/)). | HTML5 · CSS3 |
+| [**estudos-ads-uninassau**](https://github.com/lucanxx/estudos-ads-uninassau) | Anotações, scripts SQL e exercícios práticos da graduação em ADS. | SQL · Java · Requisitos |
 
 ---
 
-<div align="center">
-  <sub>Goiana – PE · Disponível para estágio remoto (Brasil) ou híbrido (Recife/PE · João Pessoa/PB)</sub>
-</div>
+<sub>Goiana – PE, Brasil · Disponibilidade integral em horário comercial para estágio</sub>
